@@ -1,0 +1,42 @@
+# Framework de Design de Visualização - Tamara Munzner
+
+Tamara Munzner propõe uma abordagem estruturada para a análise e design de visualizações, baseada no framework "What-Why-How" e no "Nested Model".
+
+## O Framework "What-Why-How"
+Este framework serve para analisar qualquer visualização decompondo-a em três questões fundamentais:
+
+1. **What (O quê):** Abstração dos Dados.
+   - Tipos de dados (itens, atributos, links, posições, grids).
+   - Tipos de atributos (categóricos, ordinais, quantitativos).
+2. **Why (Por quê):** Abstração da Tarefa.
+   - Por que o usuário está olhando para os dados? (Apresentar, explorar, analisar, descobrir).
+   - Ações (identificar, comparar, resumir) e alvos (tendências, outliers, correlações).
+3. **How (Como):** Idiomas de Codificação e Interação.
+   - Como os dados são representados visualmente? (Canais visuais como posição, cor, tamanho, forma).
+   - Como o usuário interage? (Filtrar, navegar, selecionar, agregar).
+
+## O Modelo Aninhado (Nested Model)
+O Modelo Aninhado divide o processo de design em quatro níveis interdependentes. Um erro em um nível superior (externo) cascateia para os níveis inferiores.
+
+1. **Nível 1: Situação do Domínio (Domain Situation)**
+   - Foco: O grupo de usuários alvo e suas questões no mundo real.
+   - Ameaça: Mal-entendido sobre as necessidades do usuário ou o contexto do problema.
+   - Validação: Entrevistas, observação de fluxo de trabalho.
+
+2. **Nível 2: Abstração de Dados e Tarefas (Data/Task Abstraction)**
+   - Foco: Traduzir o problema do domínio em termos genéricos de visualização (What/Why).
+   - Ameaça: Resolver o problema errado (abstração incorreta).
+   - Validação: Testar se a abstração resolve o problema do domínio.
+
+3. **Nível 3: Idioma de Codificação Visual e Interação (Visual Encoding/Interaction Idiom)**
+   - Foco: Escolher o "Como" (gráficos específicos, cores, interações).
+   - Ameaça: O design escolhido é ineficaz para a tarefa ou dados (ex: usar gráfico de pizza para 50 categorias).
+   - Validação: Estudos de laboratório, princípios de percepção visual (Ware).
+
+4. **Nível 4: Design de Algoritmo (Algorithm Design)**
+   - Foco: Implementação computacional eficiente.
+   - Ameaça: O código é lento ou não escala para o volume de dados.
+   - Validação: Medição de tempo de execução e uso de memória.
+
+## Princípio de Validação
+Cada nível requer formas diferentes de validação. O framework enfatiza que a eficácia de uma visualização não depende apenas de um "bom gráfico", mas de quão bem ele resolve o problema original do usuário (Nível 1).

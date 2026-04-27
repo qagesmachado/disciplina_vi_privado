@@ -1,0 +1,36 @@
+# Fundamentos Teóricos de Percepção Visual - Colin Ware
+
+Colin Ware propõe um modelo de processamento visual em três estágios para explicar como percebemos informações e como isso deve guiar o design de visualização de dados.
+
+## Modelo de 3 Estágios de Percepção Visual
+
+1. **Estágio 1: Processamento Paralelo de Atributos de Baixo Nível (Atributos Pré-atentivos)**
+   - Ocorre de forma automática, inconsciente e extremamente rápida (paralela).
+   - Milhões de neurônios trabalham simultaneamente para extrair características básicas do campo visual.
+   - **Canais Principais:**
+     - **Forma:** Orientação, tamanho, alongamento, curvatura, marcas adicionadas, posição espacial.
+     - **Cor:** Matiz (hue), saturação, brilho/intensidade.
+     - **Movimento:** Direção, velocidade, cintilação.
+   - **Pop-out Effect:** Elementos que se destacam instantaneamente devido a uma diferença clara em um desses atributos.
+
+2. **Estágio 2: Reconhecimento de Padrões (Princípios de Gestalt)**
+   - O cérebro organiza os atributos de baixo nível em estruturas e padrões.
+   - É um processo mais lento que o primeiro e envolve atenção.
+   - **Princípios de Gestalt Aplicados:**
+     - **Proximidade:** Elementos próximos são vistos como um grupo.
+     - **Similaridade:** Elementos com cores ou formas parecidas são agrupados.
+     - **Continuidade:** O olho segue o caminho mais suave em linhas que se cruzam.
+     - **Fechamento (Closure):** Tendência a preencher lacunas para ver formas completas.
+     - **Simetria:** Elementos simétricos são percebidos como pertencentes ao mesmo objeto.
+     - **Região Comum:** Elementos dentro de um limite definido são agrupados.
+     - **Conectividade:** Elementos ligados por uma linha são vistos como relacionados.
+
+3. **Estágio 3: Processamento Sequencial e Memória de Trabalho (Variáveis Visuais)**
+   - O estágio mais alto, onde a atenção é direcionada para responder a perguntas específicas.
+   - Interfaces visuais são usadas como uma extensão da memória de trabalho (external cognition).
+   - Envolve a leitura de rótulos, eixos e a interpretação consciente do significado dos dados.
+
+## Lições para o Design
+- Use atributos pré-atentivos para destacar informações críticas.
+- Organize o layout respeitando as leis de Gestalt para reduzir a carga cognitiva.
+- Minimize a necessidade de busca visual consciente (Estágio 3) para tornar a visualização intuitiva.
